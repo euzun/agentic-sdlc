@@ -5,7 +5,11 @@
 This is the **full-length deep dive** (~20 min read). A shorter overview lives on my blog: [euzun.github.io](https://euzun.github.io/blog/agentic-sdlc/).
 
 > [!NOTE]
-> **Artifacts coming to this repository:** the project-agnostic bootstrap prompt, the self-detecting skill, and the generated orchestrator and sub-plans from my own run — after a cleanup pass. Watch the repo if you want the ping.
+> **Artifacts in this repository:**
+> - [`orchestration-prompt.md`](orchestration-prompt.md) — the project-agnostic bootstrap prompt / workflow spec. Drop it into a fresh repo; it interviews you and stands up the whole pipeline.
+> - [`.claude/skills/agentic-build-orchestrator/SKILL.md`](.claude/skills/agentic-build-orchestrator/SKILL.md) — the self-detecting skill. Install it alongside the prompt and just say "run the orchestrator."
+>
+> The generated orchestrator and sub-plans from my own run will join them after the run completes. Watch the repo if you want the ping.
 
 ---
 
