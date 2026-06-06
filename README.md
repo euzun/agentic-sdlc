@@ -206,4 +206,15 @@ I’ll also share all the artifacts here: the bootstrap prompt, the self-detecti
 
 ---
 
-*Everything here is my own. None of my current or prior employers is responsible for, or has any ownership of, this content. I used an AI collaborator for editorial help: grammar, section placement, and turning my hand-drawn or textually described diagrams into SVG figures. The diagrams, and the idea, process, and content of this document, are [free to reuse with attribution](LICENSE) (CC BY 4.0).*
+## License
+
+Everything in this repository is free to reuse with attribution, under two licenses by content type:
+
+- **Text, figures, and documentation** (this README, the SVG figures) — [CC BY 4.0](LICENSE)
+- **Functional artifacts** (`orchestration-prompt.md`, the skill under `.claude/`, and any future generated orchestrator/sub-plan files or code) — [MIT](LICENSE-MIT)
+
+Use either freely, including commercially; just keep the credit.
+
+---
+
+*Everything here is my own. None of my current or prior employers is responsible for, or has any ownership of, this content. I used an AI collaborator for editorial help: grammar, section placement, and turning my hand-drawn or textually described diagrams into SVG figures.*
